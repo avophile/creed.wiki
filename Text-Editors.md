@@ -1,0 +1,32 @@
+The following text editors are approved for Daft Lab project use, but this is not an exhaustive list. If you want to use a different one, and can you can prove it's merit, then go for it.
+
+## VIM
+All developers should know the basics of using VIM, as it is the standard text editing environment on Linux based servers. It's also automatically available on OSX systems.
+
+Pros:
+* Ubiquitous
+* Unmatched text editing speed due to modal based editing
+* Plugins can fill in the gaps in functionality
+* Free
+
+Cons:
+* Awful default configuration
+* Lacks advanced refactoring and debugging features of IDEs
+
+## Sublime Text
+Pros:
+* Sane default configuration
+* Plugins can fill in the gaps in functionality
+* Easy to pick up
+
+Cons:
+* Lacks advanced refactoring and debugging features of IDEs
+
+## PHP Storm
+Pros:
+* Advanced meta information and insight into large codebase
+* Refactoring and interactive debugging tools built in
+
+Cons:
+* Busy default UI
+* Advanced features only available for PHP, SQL, JS, and markup.
