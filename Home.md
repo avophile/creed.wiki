@@ -1,1 +1,1 @@
-Welcome to the creed wiki!
+Please keep this wiki up to date.
