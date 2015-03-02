@@ -1,4 +1,4 @@
-All team members should develop, test and stage our code in identical circumstances. Each computer will have a unique sandbox identical to sandboxes on all the other developers machines that will allow each of us to work locally on a branch of code. 
+All team members should develop, test and stage our code in identical circumstances. Each computer will have a unique sandbox identical to sandboxes on all the other developers' machines that will allow each of us to work locally on a branch of code. 
 
 We start with VirtualBox. Virtual box is a virtualization software or application that allows a virtual operating system to run on our computers. VirtualBox will let us run a virtual OS without actually creating a real partition and installing a real OS. Daftlabs uses a type of LAMP stack for its virtual OS. This is some combination of Ubuntu Server (L), Apache web server (A), and/or mySQL (M) and/or PHP (P).  
 
