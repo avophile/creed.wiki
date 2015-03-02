@@ -8,6 +8,8 @@ Download VirtualBox here:
 
 https://www.virtualbox.org/wiki/Downloads
 
+Install VirtualBox. You do not have to configure it. Configuration will be done automagically via Vagrant. 
+
 Vagrant is a provisioning software that creates a virtual server to run on the virtual OS.  We will run Vagrantfile from the command line to install and run a pre-configured server using Vagrant. The file is found under the "vendor" folder for each project on Github. This will create a server that serves the code for the websites we build while we're building or making changes to them. Once that is set up on our machines, we merely need to type "vagrant up" to spin up the virtual server. You can communicate with the server by using the "vagrant ssh" command. When finished using a server, or if there are problems with its functioning or configuration, you can "vagrant destroy" it. Since its a virtual machine, it is often more efficient to simply destroy and relaunch a new instance if you have a problem.
 
 Download Vagrant here:
