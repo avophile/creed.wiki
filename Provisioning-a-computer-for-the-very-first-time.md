@@ -29,4 +29,7 @@ In order to initialize a new mac user to work on a repository:
 6. Access the correct repo on the server:
 	cd /var/www/golavender.github.io
 
+7. launch grunt:
+	grunt watch
+
 
