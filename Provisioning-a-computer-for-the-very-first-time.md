@@ -1,14 +1,14 @@
 # Overview
 
-All team members should develop, test and stage our code in identical circumstances. Each computer will have a unique sandbox identical to sandboxes on all the other developers' machines that will allow each of us to work locally on a branch of code. 
+All team members should develop, test and stage in identical circumstances. Each computer will have a unique sandbox identical to sandboxes on all the other developers' machines that will allow each of us to work locally on a branch of code. 
 
 We start with VirtualBox. Virtual box is a virtualization software or application that allows a virtual operating system to run on our computers. VirtualBox will let us run a virtual OS without actually creating a real partition and installing a real OS. Daftlabs uses a type of LAMP stack for its virtual OS. This is some combination of Ubuntu Server (L), Apache web server (A), and/or mySQL (M) and/or PHP (P).  
 
-Vagrant is a provisioning software that creates a virtual server to run on the virtual OS.  There is a Vagrantfile that we will run from the command line to fully install and run a pre-configured server using Vagrant. The file is found under the "vendor" folder for each project on Github. This will create a server that serves the code for the websites we build while we're building or making changes to them. Once that is set up on our machines, we merely need to type vagrant up and we're off to the races. You can communicate with the server by using the vagrant ssh command. When done, or if there are problems with the functioning or configuration of the server, you can vagrant destroy it. Since its a virtual machine, it is often more efficient to simply destroy one and relaunch a new instance if you have a problem.
+Vagrant is a provisioning software that creates a virtual server to run on the virtual OS.  We will run Vagrantfile from the command line to install and run a pre-configured server using Vagrant. The file is found under the "vendor" folder for each project on Github. This will create a server that serves the code for the websites we build while we're building or making changes to them. Once that is set up on our machines, we merely need to type "vagrant up" to spin up the virtual server. You can communicate with the server by using the "vagrant ssh" command. When finished using a server, or if there are problems with its functioning or configuration, you can "vagrant destroy" it. Since its a virtual machine, it is often more efficient to simply destroy and relaunch a new instance if you have a problem.
 
 Chef is used to provision (load and configure) virtual software on the virtual machines we provisioned with Vagrant. One critical step is to map port 8888 in localhost to port 80 on the virtual server so that the web files we work on will be served to our browser by the virtual server we created. 
 
-# Step by Step
+Step by Step
 In order to initialize a new mac user to work on a repository:
 
 1.Create a code folder in the directory:
