@@ -11,11 +11,24 @@ Chef is used to provision (load and configure) virtual software on the virtual m
 # Step by Step
 In order to initialize a new mac user to work on a repository:
 
-Create a code folder in the directory
+1.Create a code folder in the directory:
 	mkdir code
 
-2. Go to that directory
+2. Go to that directory:
 	cd code
 
-3. Clone the git repository to that directory
-	git clone —recursive git@github.com:put the address of the repository here
+3. Clone the git repository to that directory:
+	git clone —recursive git@github.com:golavender.github.io
+
+(you will need to have set up your account with aa ssh key to do this - see git docs for details https://help.github.com/articles/generating-ssh-keys/)
+
+4. When that works launch the virtual server
+	vagrant up
+
+5. Loin to the server via ssh:
+	vagrant ssh
+
+6. Access the correct repo on the server:
+	cd /var/www/golavender.github.io
+
+
