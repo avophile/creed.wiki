@@ -11,7 +11,7 @@ Chef is used to provision (load and configure) virtual software on the virtual m
 Step by Step
 In order to initialize a new mac user to work on a repository:
 
-1.Create a code folder in the directory:
+1. Create a code folder in the directory:
 	mkdir code
 
 2. Go to that directory:
