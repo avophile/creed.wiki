@@ -56,21 +56,28 @@ In order to initialize a new mac user to work on a repository:
 
 3. Clone the git repository to that directory:
 	git clone —recursive git@github.com:golavender.github.io (you will need to have set up your account with aa ssh key to do this - see git docs for details https://help.github.com/articles/generating-ssh-keys/)
+This loads the entire branch, including master and development source to your computer.
 
-4. When that works launch the virtual server:
+5. CRITICAL STEP: create your own branch of code off of the development branch to work on.
+
+git checkout development
+
+git checkout -b name_of_your_new_branch_here
+
+6. When that works launch the virtual server:
 	vagrant up
 
-5. Loin to the server via ssh:
+7. Loin to the server via ssh:
 	vagrant ssh
 
 You can tell your terminal session is connected to the virtual machine because you will see a prompt like this:
 
 vagrant@vagrant:~$
 
-6. If you are not there, you can access the correct repo on the virtual server:
+8. If you are not there, you can access the correct repo on the virtual server:
 	cd /var/www/golavender.github.io
 
-7. launch grunt:
+9. launch grunt:
 	grunt watch
 
 Grunt is the application that watches any changes you make in your Lavender code and ultimately compiles those to .html files that are read by the browser. It does all the grunt-work in the background as you edit your files, and automatically recompiles the Lavender code into .html each time you make a change. It will confirm the change in a terminal session connected to the virtual machine with a message like so:
