@@ -20,7 +20,28 @@ Install Vagrant. You do not need to configure it. It will be automagically confi
 
 Chef is used to provision (load and configure) virtual software on the virtual machines we provisioned with Vagrant. One critical step is to map port 8888 in localhost to port 80 on the virtual server so that the web files we work on will be served to our browser by the virtual server we created. 
 
-Chef is automatically installed when we install Vagrant.
+Install the Chef development kit here:
+
+https://downloads.chef.io/chef-dk/
+
+Install the Chef development kit. 
+
+Then install the Berkshelf plugin for Vagrant:
+
+vagrant plugin install vagrant-berkshelf
+
+Detailed instructions are here:
+
+https://github.com/berkshelf/vagrant-berkshelf
+
+Next, install the omnibus plugin for vagrant:
+
+vagrant plugin install vagrant-omnibus
+
+More detailed instructions are here:
+
+https://github.com/chef/vagrant-omnibus
+
 
 ## Step by Step
 In order to initialize a new mac user to work on a repository:
