@@ -16,11 +16,11 @@ We use vagrant and chef for provisioning development servers, so make sure you h
 
 3. Check your changes, both on files served by the virtual server on your dev machine and it terminal using git diff file_name.
 
-_ProTip: Any non trivial change is probably going to require some tests. You did write tests right?_
+ProTip: Any non trivial change is probably going to require some tests. You did write tests right?_
 
 3. Push your branch to Github. 
 
-_ProTip: Make sure your commit messages are useful. Any developer will be able to see what you did by generating a diff, but sometimes it’s hard to tell why your change was necessary, so make sure to address that. There is optional Pivotal Tracker integration support available. If you reference the pivotal tracker id in your commit message, it will automagically show up in the pivotal tracker activity history._ [http://pivotallabs.com/level-up-your-development-workflow-with-github-pivotal-tracker/](http://pivotallabs.com/level-up-your-development-workflow-with-github-pivotal-tracker/)
+ProTip: Make sure your commit messages are useful. Any developer will be able to see what you did by generating a diff, but sometimes it’s hard to tell why your change was necessary, so make sure to address that. There is optional Pivotal Tracker integration support available. If you reference the pivotal tracker id in your commit message, it will automagically show up in the pivotal tracker activity history._ [http://pivotallabs.com/level-up-your-development-workflow-with-github-pivotal-tracker/](http://pivotallabs.com/level-up-your-development-workflow-with-github-pivotal-tracker/)
 
 4. Open a pull request referencing your branch with the Github user interface. The description of the pull request should include a link to the Pivotal Tracker story.
 As soon as your pull request is open, the RoboJim application will immediately run chef with your branch on the corresponding project continuous integration server. When the server is ready, RoboJim will execute the project’s test suite. If all tests pass he will comment on your pull request with a :+1:, or a :-1: down if otherwise. Every time you update a branch with a new commit, RoboJim will rerun the test suite, and then update with new comment.
