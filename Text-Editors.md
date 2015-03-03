@@ -22,6 +22,14 @@ Pros:
 Cons:
 * Lacks advanced refactoring and debugging features of IDEs
 
+Notes:
+* You can configure Sublime Text 2 to highlight Lavender like Jade by entering these commands:
+
+cd ~/Library/Application\ Support/Sublime\ Text\ 2/Packages
+git clone https://github.com/davidrios/jade-tmbundle Jade
+
+Then, in Sublime, open the file you want to work with and select View > Syntax > jade-tm bundle > Jade
+
 ## PHP Storm
 Pros:
 * Advanced meta information and insight into large codebase
