@@ -61,31 +61,33 @@ https://help.github.com/articles/generating-ssh-keys/)
 	git clone —recursive git@github.com:golavender.github.io 
         This loads the entire branch, including master and development source to your computer.
 
-5. CRITICAL STEP: create your own branch of code off of the development branch to work on.
+4. CRITICAL STEP: create your own branch of code off of the development branch to work on.
 
-        git checkout development
+        4a. git checkout development
  
-        git checkout -b name_of_your_new_branch_here (Name hint: Name your branch something related to    the issue you are working on.)vagrant
+        4b. git checkout -b name_of_your_new_branch_here 
 
-6. Next launch the virtual server:
+Name hint: Name your branch something related to the issue you are working on. 
+
+5. Next launch the virtual server:
 	vagrant up
 
 This will "spin up" a virtual server on your development computer to host the files as you work on them.
 Pay attention to any errors you may receive while you vagrant up.
 
-7. Login to the server via ssh:
+6. Login to the server via ssh:
 	vagrant ssh
 
 You can tell your terminal session is connected to the virtual machine because you will see a prompt like this:
 
 vagrant@vagrant:~$
 
-8. If you are not there, you can access the correct repo on the virtual server:
+7. If you are not there, you can access the correct repo on the virtual server:
 	cd /var/www/golavender.github.io
 
 The var prefix indicates the mirrored code residing on the virtual server. 
 
-9. launch grunt:
+8. launch grunt:
 	grunt watch
 
 Grunt is the application that watches any changes you make in your Lavender code and ultimately compiles those to .html files that are read by the browser. It does all the grunt-work in the background as you edit your files, and automatically recompiles the Lavender code into .html each time you make a change. It will confirm the change in a terminal session connected to the virtual machine with a message like so:
@@ -101,6 +103,6 @@ You are then able to refresh your web page served on the virtual server and see 
 
 Here are some tips for Vagrant:
 
-You establish communicatations with the server by using the "vagrant ssh" command. When finished using a server, or if there are problems with its functioning or configuration, you can "vagrant destroy" it. Since its a virtual machine, it is often more efficient to simply destroy and relaunch a new instance if you have a problem.
+You establish communications with the server by using the "vagrant ssh" command. When finished using a server, or if there are problems with its functioning or configuration, you can "vagrant destroy" it. Since its a virtual machine, it is often more efficient to simply destroy and relaunch a new instance if you have a problem.
 
 
