@@ -90,6 +90,19 @@ The var prefix indicates the mirrored code residing on the virtual server.
 8. launch grunt:
 	grunt watch
 
+The command line will look like this:
+
+vagrant@vagrant:/var/www/golavender.github.io$ grunt
+
+The response will let you know grunt is up and running and you are ready to work:
+
+Running "exec:lavender" (exec) task
+
+Done, without errors.
+vagrant@vagrant:/var/www/golavender.github.io$ grunt watch
+Running "watch" task
+Waiting...
+
 Grunt is the application that watches any changes you make in your Lavender code and ultimately compiles those to .html files that are read by the browser. It does all the grunt-work in the background as you edit your files, and automatically recompiles the Lavender code into .html each time you make a change. It will confirm the change in a terminal session connected to the virtual machine with a message like so:
 
 >> File "views/index.lavender" changed.
