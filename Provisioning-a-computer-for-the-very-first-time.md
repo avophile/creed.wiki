@@ -69,6 +69,16 @@ In order to initialize a new mac user to work on a repository:
 7. launch grunt:
 	grunt watch
 
+Grunt is the magic application that watches any changes you make in your Lavender code and ultimately compiles those to .html files that are read by the browser. It works in the background as you edit your files, and automatically recompiles the Lavender code into .html each time you make a change. It will confirm the change in a terminal session connected to the virtual machine with a message like so:
+
+>> File "views/index.lavender" changed.
+
+...and then compile the changes into .html like so:
+
+Running "exec:lavender" (exec) task
+
+You are then able to refresh your web page served on the virtual server and see the changes in situ. 
+
 
 Here are some tips for Vagrant:
 
