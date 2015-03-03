@@ -46,7 +46,10 @@ Almost ready to vagrant up!
 
 
 ## Step by Step
-In order to initialize a new mac user to work on a repository:
+The following instructions will get you started working on your unique branch of a shared repository on github. You will need to have a github account an an SSH key and password to complete the process. A good tutorial on how to create your ssh key is here:
+
+https://help.github.com/articles/generating-ssh-keys/)
+
 
 1. Create a code folder in the directory:
 	mkdir code
@@ -55,22 +58,22 @@ In order to initialize a new mac user to work on a repository:
 	cd code
 
 3. Clone the git repository to that directory:
-	git clone —recursive git@github.com:golavender.github.io (you will need to have set up your account with aa ssh key to do this - see git docs for details https://help.github.com/articles/generating-ssh-keys/)
-This loads the entire branch, including master and development source to your computer.
+	git clone —recursive git@github.com:golavender.github.io 
+        This loads the entire branch, including master and development source to your computer.
 
 5. CRITICAL STEP: create your own branch of code off of the development branch to work on.
 
-git checkout development
+        git checkout development
+ 
+        git checkout -b name_of_your_new_branch_here (Name hint: Name your branch something related to    the issue you are working on.)vagrant
 
-git checkout -b name_of_your_new_branch_here (Name hint: Name your branch something related to the issue you are working on.)vagrant
-
-6. When that works launch the virtual server:
+6. Next launch the virtual server:
 	vagrant up
 
 This will "spin up" a virtual server on your development computer to host the files as you work on them.
 Pay attention to any errors you may receive while you vagrant up.
 
-7. Loin to the server via ssh:
+7. Login to the server via ssh:
 	vagrant ssh
 
 You can tell your terminal session is connected to the virtual machine because you will see a prompt like this:
@@ -79,6 +82,8 @@ vagrant@vagrant:~$
 
 8. If you are not there, you can access the correct repo on the virtual server:
 	cd /var/www/golavender.github.io
+
+The var prefix indicates the mirrored code residing on the virtual server. 
 
 9. launch grunt:
 	grunt watch
