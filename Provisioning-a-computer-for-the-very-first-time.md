@@ -83,7 +83,7 @@ You can tell your terminal session is connected to the virtual machine because y
 vagrant@vagrant:~$
 
 7. If you are not there, you can access the correct repo on the virtual server:
-	cd /var/www/golavender.github.io
+	  cd /var/www/golavender.github.io
 
 The var prefix indicates the mirrored code residing on the virtual server. 
 
