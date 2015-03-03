@@ -62,10 +62,13 @@ This loads the entire branch, including master and development source to your co
 
 git checkout development
 
-git checkout -b name_of_your_new_branch_here
+git checkout -b name_of_your_new_branch_here (Name hint: Name your branch something related to the issue you are working on.)vagrant
 
 6. When that works launch the virtual server:
 	vagrant up
+
+This will "spin up" a virtual server on your development computer to host the files as you work on them.
+Pay attention to any errors you may receive while you vagrant up.
 
 7. Loin to the server via ssh:
 	vagrant ssh
