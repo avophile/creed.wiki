@@ -65,8 +65,9 @@ https://help.github.com/articles/generating-ssh-keys/)
 	`git clone —recursive git@github.com:golavender.github.io `
         This loads the entire branch, including master and development source to your computer.
  
-        (If that doesn't work, try: `git clone git@github.com:golavender/golavender.github.io.git` )
-
+        (If that doesn't work, try: 
+             `git clone git@github.com:golavender/golavender.github.io.git` 
+         )
 
 
 4. CRITICAL STEP: create your own branch of code off of the development branch to work on.
