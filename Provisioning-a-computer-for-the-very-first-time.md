@@ -64,6 +64,10 @@ https://help.github.com/articles/generating-ssh-keys/)
 3. Clone the git repository to that directory:
 	`git clone —recursive git@github.com:golavender.github.io `
         This loads the entire branch, including master and development source to your computer.
+ 
+        (If that doesn't work, try: `git clone git@github.com:golavender/golavender.github.io.git` )
+
+
 
 4. CRITICAL STEP: create your own branch of code off of the development branch to work on.
 
@@ -121,5 +125,4 @@ You are then able to refresh your web page served on the virtual server and see 
 Here are some tips for Vagrant:
 
 You establish communications with the server by using the "vagrant ssh" command. When finished using a server, or if there are problems with its functioning or configuration, you can "vagrant destroy" it. Since its a virtual machine, it is often more efficient to simply destroy and relaunch a new instance if you have a problem.
-
 
