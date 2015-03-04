@@ -28,6 +28,8 @@ https://downloads.chef.io/chef-dk/
 
 Install the Chef development kit. 
 
+NOTE: you may need to restart your computer after installing chef.
+
 Then install the Berkshelf plugin for Vagrant:
 
 `vagrant plugin install vagrant-berkshelf`
