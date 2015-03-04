@@ -4,13 +4,13 @@ All team members should develop, test and stage in identical circumstances. Each
 
 We start with VirtualBox. Virtual box is a virtualization software or application that allows a virtual operating system to run on our computers. VirtualBox will let us run a virtual OS without actually creating a real partition and installing a real OS. Daftlabs uses a type of LAMP stack for its virtual OS. This is some combination of Ubuntu Server (L), Apache web server (A), and/or mySQL (M) and/or PHP (P).  
 
-Download VirtualBox here:
+Download VirtualBox here and then install it:
 
 https://www.virtualbox.org/wiki/Downloads
 
-or, type `sudo apt-get install virtualbox` in the command line.
+or, if you have apt-get, type `sudo apt-get install virtualbox` in the command line.
 
-Install VirtualBox. You do not have to configure it. Configuration will be done automagically via Vagrant. 
+You do not have to configure it. Configuration will be done automagically via Vagrant. 
 
 Vagrant is a provisioning software that creates a virtual server to run on the virtual OS.  We will run Vagrantfile from the command line to install and run a pre-configured server using Vagrant. The file is found under the "vendor" folder for each project on Github. This will create a server that serves the code for the websites we build while we're building or making changes to them. 
 
@@ -30,7 +30,7 @@ Install the Chef development kit.
 
 Then install the Berkshelf plugin for Vagrant:
 
-vagrant plugin install vagrant-berkshelf
+`vagrant plugin install vagrant-berkshelf`
 
 Detailed instructions are here:
 
@@ -38,7 +38,7 @@ https://github.com/berkshelf/vagrant-berkshelf
 
 Next, install the omnibus plugin for vagrant:
 
-vagrant plugin install vagrant-omnibus
+`vagrant plugin install vagrant-omnibus`
 
 More detailed instructions are here:
 
@@ -54,43 +54,43 @@ https://help.github.com/articles/generating-ssh-keys/)
 
 
 1. Create a code folder in the directory:
-	mkdir code
+	`mkdir code`
 
 2. Go to that directory:
-	cd code
+	`cd code`
 
 3. Clone the git repository to that directory:
-	git clone —recursive git@github.com:golavender.github.io 
+	`git clone —recursive git@github.com:golavender.github.io `
         This loads the entire branch, including master and development source to your computer.
 
 4. CRITICAL STEP: create your own branch of code off of the development branch to work on.
 
-        4a. git checkout development
+        4a. `git checkout development`
  
-        4b. git checkout -b name_of_your_new_branch_here 
+        4b. `git checkout -b name_of_your_new_branch_here `
 
 Name hint: Name your branch something related to the issue you are working on. 
 
 5. Next launch the virtual server:
-	vagrant up
+	`vagrant up`
 
 This will "spin up" a virtual server on your development computer to host the files as you work on them.
 Pay attention to any errors you may receive while you vagrant up.
 
 6. Login to the server via ssh:
-	vagrant ssh
+	`vagrant ssh`
 
 You can tell your terminal session is connected to the virtual machine because you will see a prompt like this:
 
 vagrant@vagrant:~$
 
 7. If you are not there, you can access the correct repo on the virtual server:
-	  cd /var/www/golavender.github.io
+	  `cd /var/www/golavender.github.io`
 
 The var prefix indicates the mirrored code residing on the virtual server. 
 
 8. launch grunt:
-	grunt watch
+	`grunt watch`
 
 The command line will look like this:
 
