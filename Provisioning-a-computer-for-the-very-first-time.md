@@ -8,6 +8,8 @@ Download VirtualBox here:
 
 https://www.virtualbox.org/wiki/Downloads
 
+or, type `sudo apt-get install virtualbox` in the command line.
+
 Install VirtualBox. You do not have to configure it. Configuration will be done automagically via Vagrant. 
 
 Vagrant is a provisioning software that creates a virtual server to run on the virtual OS.  We will run Vagrantfile from the command line to install and run a pre-configured server using Vagrant. The file is found under the "vendor" folder for each project on Github. This will create a server that serves the code for the websites we build while we're building or making changes to them. 
