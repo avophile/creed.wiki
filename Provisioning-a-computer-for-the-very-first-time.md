@@ -20,9 +20,7 @@ http://www.vagrantup.com/downloads.html
 
 Install Vagrant. You do not need to configure it. It will be automagically configured when you "vagrant up."
 
-Chef is used to provision (load and configure) virtual software on the virtual machines we provisioned with Vagrant. One critical step is to map port 8888 in localhost to port 80 on the virtual server so that the web files we work on will be served to our browser by the virtual server we created. 
-
-Install the Chef development kit here:
+Chef is used to provision (load and configure) virtual software on the virtual machines we provisioned with Vagrant. Install the Chef development kit here:
 
 https://downloads.chef.io/chef-dk/
 
