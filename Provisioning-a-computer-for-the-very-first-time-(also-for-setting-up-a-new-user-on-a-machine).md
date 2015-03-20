@@ -85,12 +85,12 @@ You can tell your terminal session is connected to the virtual machine because y
 
 vagrant@vagrant:~$
 
-7. If you are not there, you can access the correct repo on the virtual server:
+7. Change into the directory on the virtual server that is automatically synced with the branch you created:
 	  `cd /var/www/golavender.github.io`
 
-The var prefix indicates the mirrored code residing on the virtual server. 
+(Vagrantfile told Vagrant to create the /var/www file on the virtual server.) 
 
-8. launch grunt:
+8. Launch grunt:
 	`grunt watch`
 
 The command line will look like this:
