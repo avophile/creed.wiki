@@ -60,9 +60,8 @@ https://help.github.com/articles/generating-ssh-keys/)
 	`cd code`
 
 3. Clone the git repository to that directory:
-	`git clone —recursive git@github.com:golavender.github.io.git `
+	`git clone --recursive git@github.com:golavender.github.io.git `
         This loads the entire branch, including master and development source to your computer. If that doesn't work, try: `git clone git@github.com:golavender/golavender.github.io.git --recursive` 
-    
 
 4. CRITICAL STEP: create your own branch of code off of the development branch to work on.
 
