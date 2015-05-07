@@ -48,7 +48,7 @@ Almost ready to vagrant up!
 
 
 ## Step by Step
-The following instructions will get you started working on your unique branch of a shared repository on github. You will need to have a github account an an SSH key and password to complete the process. A good tutorial on how to create your ssh key is here:
+The following instructions will get you started working on your unique branch of a shared repository on github. You will need to have a github account and an SSH key and password to complete the process. A good tutorial on how to create your ssh key is here:
 
 https://help.github.com/articles/generating-ssh-keys/)
 
