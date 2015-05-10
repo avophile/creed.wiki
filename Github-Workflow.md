@@ -9,7 +9,7 @@ We use vagrant and chef for provisioning development servers, so make sure you h
 * virtualbox
 * vagrant
 * vagrant omnibus
-* __see [Provisioning a Computer for the First Time](https://github.com/daftlabs/creed/wiki/Provisioning-a-computer-for-the-very-first-time-(also-for-setting-up-a-new-user-on-a-machine))__
+* _see [Provisioning a Computer for the First Time](https://github.com/daftlabs/creed/wiki/Provisioning-a-computer-for-the-very-first-time-(also-for-setting-up-a-new-user-on-a-machine))_
 
 1. Once you are ready to begin development on a story the first step is to grab the reference to the story from Pivotal Tracker. This will be the story ID. Make sure you are on the master branch of the project and then pull the latest remote changes. Branch off of master using the Pivotal Tracker ID as the branch name.
 
